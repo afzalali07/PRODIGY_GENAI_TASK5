@@ -1,0 +1,138 @@
+{
+  "experiments": [
+    {
+      "name": "observatory_x_starry_impasto",
+      "content": "observatory_mountain.png",
+      "style": "starry_swirl_impasto.png",
+      "output": "stylized_observatory.png",
+      "resolution": [
+        288,
+        288
+      ],
+      "steps": 220,
+      "lr": 0.03,
+      "content_weight": 1.0,
+      "style_weight": 100000.0,
+      "tv_weight": 10.0,
+      "seconds": 111.1,
+      "final_losses": {
+        "step": 220,
+        "total_loss": 117.848,
+        "content_loss": 73.9224,
+        "style_loss": 0.00042,
+        "tv_loss": 0.1951
+      },
+      "history": [
+        {
+          "step": 1,
+          "total_loss": 12508.7334,
+          "content_loss": 0.0,
+          "style_loss": 0.125084,
+          "tv_loss": 0.0306
+        },
+        {
+          "step": 50,
+          "total_loss": 218.2412,
+          "content_loss": 111.3966,
+          "style_loss": 0.001048,
+          "tv_loss": 0.2072
+        },
+        {
+          "step": 100,
+          "total_loss": 142.7385,
+          "content_loss": 88.1693,
+          "style_loss": 0.000526,
+          "tv_loss": 0.1997
+        },
+        {
+          "step": 150,
+          "total_loss": 125.091,
+          "content_loss": 80.5226,
+          "style_loss": 0.000426,
+          "tv_loss": 0.1966
+        },
+        {
+          "step": 200,
+          "total_loss": 114.7439,
+          "content_loss": 76.9593,
+          "style_loss": 0.000358,
+          "tv_loss": 0.1955
+        },
+        {
+          "step": 220,
+          "total_loss": 117.848,
+          "content_loss": 73.9224,
+          "style_loss": 0.00042,
+          "tv_loss": 0.1951
+        }
+      ]
+    },
+    {
+      "name": "lighthouse_x_stained_glass",
+      "content": "harbor_lighthouse.png",
+      "style": "cubist_stained_glass.png",
+      "output": "stylized_lighthouse.png",
+      "resolution": [
+        288,
+        288
+      ],
+      "steps": 220,
+      "lr": 0.03,
+      "content_weight": 1.0,
+      "style_weight": 100000.0,
+      "tv_weight": 10.0,
+      "seconds": 106.03,
+      "final_losses": {
+        "step": 220,
+        "total_loss": 587.7408,
+        "content_loss": 290.5817,
+        "style_loss": 0.002949,
+        "tv_loss": 0.2278
+      },
+      "history": [
+        {
+          "step": 1,
+          "total_loss": 27256.4492,
+          "content_loss": 0.0,
+          "style_loss": 0.272562,
+          "tv_loss": 0.0246
+        },
+        {
+          "step": 50,
+          "total_loss": 1143.359,
+          "content_loss": 346.0407,
+          "style_loss": 0.00795,
+          "tv_loss": 0.2326
+        },
+        {
+          "step": 100,
+          "total_loss": 795.972,
+          "content_loss": 327.4255,
+          "style_loss": 0.004663,
+          "tv_loss": 0.2281
+        },
+        {
+          "step": 150,
+          "total_loss": 654.8989,
+          "content_loss": 312.1332,
+          "style_loss": 0.003405,
+          "tv_loss": 0.225
+        },
+        {
+          "step": 200,
+          "total_loss": 604.1142,
+          "content_loss": 289.638,
+          "style_loss": 0.003122,
+          "tv_loss": 0.2266
+        },
+        {
+          "step": 220,
+          "total_loss": 587.7408,
+          "content_loss": 290.5817,
+          "style_loss": 0.002949,
+          "tv_loss": 0.2278
+        }
+      ]
+    }
+  ]
+}
